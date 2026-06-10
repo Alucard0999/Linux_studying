@@ -1,3 +1,4 @@
+hello master
 second line
 feature branch
 testing
