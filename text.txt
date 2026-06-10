@@ -1,3 +1,4 @@
+hello feature
 second line
 feature branch
 testing
